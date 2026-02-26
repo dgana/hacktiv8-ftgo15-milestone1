@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UKM Hub | Contact Us</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="container">
+        <div class="navbar">
+          <a class="brand" href="./index.html">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text">
+              <strong>UKM Hub</strong>
+              <span>Penghubung UKM dengan Organisasi & Pabrik</span>
+            </div>
+          </a>
+
+          <button class="btn hamburger" type="button" data-action="toggle-nav" aria-expanded="false" aria-label="Toggle menu">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            Menu
+          </button>
+
+          <nav class="nav" data-nav>
+            <a href="./index.html">Home</a>
+            <a href="./products.html">Products/Services</a>
+            <a href="./portfolio.html">Portfolio/Gallery</a>
+            <a href="./auth.html">Login/Register</a>
+            <a href="./about.html">About Us</a>
+            <a href="./contact.html" aria-current="page">Contact Us</a>
+          </nav>
+
+          <div class="nav-actions">
+            <button class="btn icon-only" type="button" data-action="toggle-theme" aria-pressed="false" aria-label="Toggle theme">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M12 3v2M12 19v2M4.22 5.22l1.42 1.42M18.36 19.36l1.42 1.42M3 12h2M19 12h2M5.22 19.78l1.42-1.42M17.36 6.64l1.42-1.42" />
+                <path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="section-title">
+          <h2>Contact Us</h2>
+          <p>Kirim pesan dan dapatkan estimasi (demo form + validasi JS)</p>
+        </div>
+
+        <div class="split">
+          <div class="panel panel-pad">
+            <form class="form" data-contact-form>
+              <div class="field">
+                <label>Nama</label>
+                <input type="text" name="name" placeholder="Nama kamu" />
+              </div>
+              <div class="field">
+                <label>Email</label>
+                <input type="email" name="email" placeholder="you@email.com" />
+              </div>
+              <div class="field">
+                <label>Kebutuhan</label>
+                <select name="need">
+                  <option value="">Pilih kebutuhan</option>
+                  <option>Landing Page</option>
+                  <option>Company Profile</option>
+                  <option>Katalog/Storefront</option>
+                  <option>Maintenance</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Pesan</label>
+                <textarea name="message" placeholder="Ceritakan bisnis kamu, target, dan referensi desain..."></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Send message</button>
+              <div data-contact-status class="hint">Kami biasanya balas dalam 1x24 jam.</div>
+            </form>
+          </div>
+
+          <div class="panel panel-pad">
+            <div class="section-title" style="margin:0 0 10px">
+              <h2>Info kontak</h2>
+              <p>Contoh data company profile</p>
+            </div>
+            <div class="grid">
+              <div class="card" style="grid-column:span 12">
+                <h3>Email</h3>
+                <p>hello@nusacraft.studio</p>
+              </div>
+              <div class="card" style="grid-column:span 12">
+                <h3>WhatsApp</h3>
+                <p>+62 812-0000-0000</p>
+              </div>
+              <div class="card" style="grid-column:span 12">
+                <h3>Office hours</h3>
+                <p>Senin - Jumat, 09.00 - 17.00</p>
+              </div>
+            </div>
+            <div class="hint" style="margin-top:10px">Tip: Setelah submit sukses, kamu akan melihat toast.</div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer">
+          <div>
+            <strong>UKM Hub</strong>
+            <div><small>UKM • Organisasi • Pabrik</small></div>
+            <div><small>&copy; <span data-year></span> All rights reserved.</small></div>
+          </div>
+          <div class="footer-links">
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" data-toast>
+    <strong data-toast-title>Title</strong>
+    <span data-toast-message>Message</span>
+  </div>
+
+  <script src="./js/main.js"></script>
+  <script>
+    document.querySelectorAll('[data-year]').forEach(el=>el.textContent = String(new Date().getFullYear()));
+  </script>
+</body>
+</html>

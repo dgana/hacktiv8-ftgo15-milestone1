@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UKM Hub | Products & Services</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="container">
+        <div class="navbar">
+          <a class="brand" href="./index.html">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text">
+              <strong>UKM Hub</strong>
+              <span>Penghubung UKM dengan Organisasi & Pabrik</span>
+            </div>
+          </a>
+
+          <button class="btn hamburger" type="button" data-action="toggle-nav" aria-expanded="false" aria-label="Toggle menu">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            Menu
+          </button>
+
+          <nav class="nav" data-nav>
+            <a href="./index.html">Home</a>
+            <a href="./products.html" aria-current="page">Products/Services</a>
+            <a href="./portfolio.html">Portfolio/Gallery</a>
+            <a href="./auth.html">Login/Register</a>
+            <a href="./about.html">About Us</a>
+            <a href="./contact.html">Contact Us</a>
+          </nav>
+
+          <div class="nav-actions">
+            <button class="btn icon-only" type="button" data-action="toggle-theme" aria-pressed="false" aria-label="Toggle theme">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M12 3v2M12 19v2M4.22 5.22l1.42 1.42M18.36 19.36l1.42 1.42M3 12h2M19 12h2M5.22 19.78l1.42-1.42M17.36 6.64l1.42-1.42" />
+                <path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="section-title">
+          <h2>Products/Services</h2>
+          <p>Paket yang bisa kamu pilih sesuai kebutuhan</p>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <h3>Starter Landing Page</h3>
+            <p>1 halaman, CTA jelas, cocok untuk promo cepat. Termasuk copy review + basic SEO.</p>
+            <div class="hint" style="margin-top:10px">Mulai dari: <strong>Rp 899K</strong></div>
+          </div>
+          <div class="card">
+            <h3>Company Profile</h3>
+            <p>Multi-page, struktur rapi, cocok untuk membangun trust. Termasuk section layanan + portofolio.</p>
+            <div class="hint" style="margin-top:10px">Mulai dari: <strong>Rp 1.899K</strong></div>
+          </div>
+          <div class="card">
+            <h3>UMKM Storefront</h3>
+            <p>Katalog produk + tombol order. Cocok untuk jualan via WhatsApp/Marketplace.</p>
+            <div class="hint" style="margin-top:10px">Mulai dari: <strong>Rp 2.499K</strong></div>
+          </div>
+        </div>
+
+        <div class="section-title" style="margin-top:22px">
+          <h2>Proses kerja</h2>
+          <p>Supaya pengerjaan jelas & terukur</p>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <h3>1) Discovery</h3>
+            <p>Brief, tujuan, target audiens, dan referensi desain.</p>
+          </div>
+          <div class="card">
+            <h3>2) Design</h3>
+            <p>Wireframe → UI (warna, typography, komponen).</p>
+          </div>
+          <div class="card">
+            <h3>3) Build & Launch</h3>
+            <p>Implementasi + revisi minor + serah terima file.</p>
+          </div>
+        </div>
+
+        <div class="panel panel-pad" style="margin-top:16px">
+          <div class="split">
+            <div>
+              <h3 style="margin:0 0 6px">Butuh estimasi cepat?</h3>
+              <p class="lead">Kirim detail bisnis kamu, kami akan rekomendasikan paket dan timeline paling pas.</p>
+            </div>
+            <div style="display:flex; gap:10px; justify-content:flex-end; align-items:center; flex-wrap:wrap">
+              <a class="btn btn-primary" href="./contact.html">Contact Us</a>
+              <a class="btn" href="./portfolio.html">Lihat hasil kerja</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer">
+          <div>
+            <strong>UKM Hub</strong>
+            <div><small>UKM • Organisasi • Pabrik</small></div>
+            <div><small>&copy; <span data-year></span> All rights reserved.</small></div>
+          </div>
+          <div class="footer-links">
+            <a href="./index.html">Home</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="toast" data-toast>
+    <strong data-toast-title>Title</strong>
+    <span data-toast-message>Message</span>
+  </div>
+
+  <script src="./js/main.js"></script>
+  <script>
+    document.querySelectorAll('[data-year]').forEach(el=>el.textContent = String(new Date().getFullYear()));
+  </script>
+</body>
+</html>

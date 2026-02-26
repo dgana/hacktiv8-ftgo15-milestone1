@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UKM Hub | Portfolio</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="container">
+        <div class="navbar">
+          <a class="brand" href="./index.html">
+            <div class="brand-mark" aria-hidden="true"></div>
+            <div class="brand-text">
+              <strong>UKM Hub</strong>
+              <span>Penghubung UKM dengan Organisasi & Pabrik</span>
+            </div>
+          </a>
+
+          <button class="btn hamburger" type="button" data-action="toggle-nav" aria-expanded="false" aria-label="Toggle menu">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            Menu
+          </button>
+
+          <nav class="nav" data-nav>
+            <a href="./index.html">Home</a>
+            <a href="./products.html">Products/Services</a>
+            <a href="./portfolio.html" aria-current="page">Portfolio/Gallery</a>
+            <a href="./auth.html">Login/Register</a>
+            <a href="./about.html">About Us</a>
+            <a href="./contact.html">Contact Us</a>
+          </nav>
+
+          <div class="nav-actions">
+            <button class="btn icon-only" type="button" data-action="toggle-theme" aria-pressed="false" aria-label="Toggle theme">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M12 3v2M12 19v2M4.22 5.22l1.42 1.42M18.36 19.36l1.42 1.42M3 12h2M19 12h2M5.22 19.78l1.42-1.42M17.36 6.64l1.42-1.42" />
+                <path d="M12 18a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="section-title">
+          <h2>Portfolio/Gallery</h2>
+          <p>Klik salah satu project untuk lihat detail (modal)</p>
+        </div>
+
+        <div class="gallery">
+          <div class="tile" data-open-modal data-title="Kopi Nusantara" data-tag="Landing Page" data-desc="Landing page untuk coffee shop: menu highlight, promo membership, dan CTA WhatsApp.">
+            <div class="thumb" aria-hidden="true"></div>
+            <div class="meta">
+              <strong>Kopi Nusantara</strong>
+              <span>Landing Page</span>
+            </div>
+          </div>
+          <div class="tile" data-open-modal data-title="Batik Lestari" data-tag="Company Profile" data-desc="Company profile brand batik: cerita brand, katalog koleksi, dan galeri lookbook.">
+            <div class="thumb" aria-hidden="true" style="background:linear-gradient(135deg, rgba(124,240,214,.18), rgba(110,168,255,.14))"></div>
+            <div class="meta">
+              <strong>Batik Lestari</strong>
+              <span>Company Profile</span>
+            </div>
+          </div>
+          <div class="tile" data-open-modal data-title="Studio Foto Senja" data-tag="Booking" data-desc="Microsite untuk studio foto: pricing, jadwal, dan formulir booking.">
+            <div class="thumb" aria-hidden="true" style="background:linear-gradient(135deg, rgba(255,255,255,.10), rgba(110,168,255,.16))"></div>
+            <div class="meta">
+              <strong>Studio Foto Senja</strong>
+              <span>Booking</span>
+            </div>
+          </div>
+          <div class="tile" data-open-modal data-title="Dapur Ibu" data-tag="Katalog" data-desc="Katalog produk untuk frozen food: kategori, foto produk, dan tombol order.">
+            <div class="thumb" aria-hidden="true" style="background:linear-gradient(135deg, rgba(124,240,214,.16), rgba(255,255,255,.08))"></div>
+            <div class="meta">
+              <strong>Dapur Ibu</strong>
+              <span>Katalog</span>
+            </div>
+          </div>
+          <div class="tile" data-open-modal data-title="Travel Lokal" data-tag="Blog" data-desc="Blog ringan: halaman artikel, tag, dan desain yang nyaman dibaca.">
+            <div class="thumb" aria-hidden="true" style="background:linear-gradient(135deg, rgba(110,168,255,.20), rgba(0,0,0,.05))"></div>
+            <div class="meta">
+              <strong>Travel Lokal</strong>
+              <span>Blog</span>
+            </div>
+          </div>
+          <div class="tile" data-open-modal data-title="Event Organizer" data-tag="Company Profile" data-desc="Situs company profile EO: layanan, paket, testimoni, dan CTA konsultasi.">
+            <div class="thumb" aria-hidden="true" style="background:linear-gradient(135deg, rgba(124,240,214,.14), rgba(110,168,255,.20))"></div>
+            <div class="meta">
+              <strong>Event Organizer</strong>
+              <span>Company Profile</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel panel-pad" style="margin-top:16px">
+          <div class="split">
+            <div>
+              <h3 style="margin:0 0 6px">Punya project yang mirip?</h3>
+              <p class="lead">Kita bisa mulai dari template terbaik lalu disesuaikan brand kamu.</p>
+            </div>
+            <div style="display:flex; gap:10px; justify-content:flex-end; align-items:center; flex-wrap:wrap">
+              <a class="btn btn-primary" href="./contact.html">Diskusi sekarang</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer">
+          <div>
+            <strong>UKM Hub</strong>
+            <div><small>UKM • Organisasi • Pabrik</small></div>
+            <div><small>&copy; <span data-year></span> All rights reserved.</small></div>
+          </div>
+          <div class="footer-links">
+            <a href="./products.html">Services</a>
+            <a href="./contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal" data-modal aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <strong data-modal-title>Title</strong>
+          <div class="hint" data-modal-tag></div>
+        </div>
+        <button class="btn" type="button" data-action="close-modal">Close</button>
+      </div>
+      <div class="modal-body">
+        <p class="lead" style="margin:0" data-modal-desc>Desc</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" data-toast>
+    <strong data-toast-title>Title</strong>
+    <span data-toast-message>Message</span>
+  </div>
+
+  <script src="./js/main.js"></script>
+  <script>
+    document.querySelectorAll('[data-year]').forEach(el=>el.textContent = String(new Date().getFullYear()));
+  </script>
+</body>
+</html>
